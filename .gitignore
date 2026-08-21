@@ -6,6 +6,10 @@ dist/
 
 # ===== 打包产物（二进制发布走 GitHub Release，不入库） =====
 call_client_win64.zip
+call_server_win64.zip
+call_server
+call_server_linux64.tar.gz
+call_server_linux64.zip
 
 # ===== Qt Creator / CMake 用户文件 =====
 CMakeLists.txt.user
